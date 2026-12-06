@@ -6,6 +6,7 @@ from gamemaker import GameData
 from journal import Journal, read
 from inventory import rewrite_inventory
 from native import rewrite_strings
+from chalk import assets, rewrite_chalk
 from preflight import resolve_cli
 
 MEMBERS = ("data.win", "OFL-Russo-One.txt")
@@ -28,6 +29,9 @@ def workspace(root, status, line, digest):
         "generation": status["generation"], "source_sha256": manifest["source_sha256"],
         "translations_sha256": digest(line(records).encode()),
     }
+    chalk = assets(root, proof["source_sha256"])
+    if chalk:
+        proof["chalk_assets"] = chalk
     return proof, rows
 
 
@@ -92,7 +96,8 @@ def build(root, source, command, check, line, digest):
         launcher = resolve_cli(command) if isinstance(command, str) else command
         rebuilt = rewrite_strings(source, edits, launcher, extend_font=True)
         contents = {
-            "data.win": rewrite_inventory(rebuilt, inventory_records, launcher),
+            "data.win": rewrite_chalk(root, rewrite_inventory(rebuilt, inventory_records, launcher),
+                                      launcher, proof.get("chalk_assets", {})),
             "OFL-Russo-One.txt": notice,
         }
         confirmed, _ = workspace(root, check(), line, digest)

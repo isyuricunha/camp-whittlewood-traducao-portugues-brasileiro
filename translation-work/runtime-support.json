@@ -14,7 +14,7 @@
   "schema": 1,
   "toolchain": {
     "mode": "lf",
-    "sha256": "e70fffc3e7965cda0413fdaa9e1cd8c4debf7db646d33219c4a97efe86f8a4a0"
+    "sha256": "d67886cd718d0e0ed49cf4d10195fdeb89510c37ee72c66cc47ab539793230b9"
   },
   "utmt_version": "0.9.2.0+03c7048438347799e0717b6e57a9358d000472e0"
 }

@@ -1,5 +1,45 @@
 {
   "files": {
+    "translation-work/assets/tutorial-chalk/spr_tutorialChalkBag_0.png": {
+      "mode": "binary",
+      "sha256": "3985964ea808d38c201ae92ac56ccc88d8cba22fd860e3330290b41c748f0124"
+    },
+    "translation-work/assets/tutorial-chalk/spr_tutorialChalkBag_1.png": {
+      "mode": "binary",
+      "sha256": "fe501a8ce00e4c0e2adcb3412c5020c155326d7cdf5e9886e7b8060eded67fe7"
+    },
+    "translation-work/assets/tutorial-chalk/spr_tutorialChalkMisc_0.png": {
+      "mode": "binary",
+      "sha256": "b82305204bab230e181ecc12895d0fde4ac671292064dd947942c572987134ee"
+    },
+    "translation-work/assets/tutorial-chalk/spr_tutorialChalkMisc_1.png": {
+      "mode": "binary",
+      "sha256": "3605c6d470d5a362ff49e22a75b3738bb2998fba4a7b7ec14fa5e0aa944d88db"
+    },
+    "translation-work/assets/tutorial-chalk/spr_tutorialChalkMove_0.png": {
+      "mode": "binary",
+      "sha256": "54db3580bbff06deacda0d374a8a525cdcc120adaba64aba1a27cff89ba8a74c"
+    },
+    "translation-work/assets/tutorial-chalk/spr_tutorialChalkMove_1.png": {
+      "mode": "binary",
+      "sha256": "27951451895cafde4aa75d7be3914f21efd555c9ba9ba173ed974fdf0355e8b3"
+    },
+    "translation-work/assets/tutorial-chalk/spr_tutorialChalkSkip_0.png": {
+      "mode": "binary",
+      "sha256": "1787e4ee8a07614b58123e0406ce06c8d245b6656611e2322271154d77291581"
+    },
+    "translation-work/assets/tutorial-chalk/spr_tutorialChalkSkip_1.png": {
+      "mode": "binary",
+      "sha256": "fea18ec5e283d59a7e35f8c9876291cdd894945634bcabc8020e416af3305fe4"
+    },
+    "translation-work/assets/tutorial-chalk/spr_tutorialChalkTalk_0.png": {
+      "mode": "binary",
+      "sha256": "03a2a39064fdee9e0c165cddae6536a05d30d16dd33f6300dd607fc79d3876da"
+    },
+    "translation-work/assets/tutorial-chalk/spr_tutorialChalkTalk_1.png": {
+      "mode": "binary",
+      "sha256": "57818773a781dd2e607c1edbc2495c37c73adebcc5b70438c8ffd86a65a03dc2"
+    },
     "translation-work/bytecode.py": {
       "mode": "lf",
       "sha256": "7a277673b209376e7b21501794710d1b0954072a13e0327d401e143e3e1e12e5"
@@ -7,6 +47,18 @@
     "translation-work/catalog.py": {
       "mode": "lf",
       "sha256": "2790297003e836c7b57a072508184cfd31f07ab85d8d9caa807cb541e7536f1c"
+    },
+    "translation-work/chalk.py": {
+      "mode": "lf",
+      "sha256": "911b25e71803e74be0f7bca2c9aac0fbec1dee794071b8869e2568ee6ea6c106"
+    },
+    "translation-work/deployment.py": {
+      "mode": "lf",
+      "sha256": "d178b4dc3a7d2b149df6cd80d64e61275c14b817cd9e629ce1049bc2ce5cb9da"
+    },
+    "translation-work/export-chalk.csx": {
+      "mode": "lf",
+      "sha256": "22d9ae6955856a960e33d386752a0d3993b1f5073af76034a1b1aec566ae4078"
     },
     "translation-work/export-font.csx": {
       "mode": "lf",
@@ -19,6 +71,10 @@
     "translation-work/gamemaker.py": {
       "mode": "lf",
       "sha256": "bb617ee2ece0100be0150601a09e3991d5a3a664637dba1a3c364493d943bfe1"
+    },
+    "translation-work/import-chalk.csx": {
+      "mode": "lf",
+      "sha256": "4b34e7d1ba47ddb3eee31a6ea6b6ace14b54ab0f044a6497a9375947d31d3e24"
     },
     "translation-work/import-font.csx": {
       "mode": "lf",
