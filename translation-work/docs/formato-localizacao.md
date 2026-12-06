@@ -44,7 +44,7 @@ No Windows, a recompilação dos 35 rótulos com textos de teste produziu a alte
 
 ## Revisão da cobertura
 
-O catálogo atual contém 1.807 entradas pendentes. A auditoria registra separadamente, no arquivo `review.jsonl`, 480 literais cujos usos foram classificados como chaves de lógica, valores de save, rótulos técnicos ou pontuação estrutural. Cada registro mantém as referências e os destinos observados. Não há literais pendentes nessa fila para a revisão inicial.
+O catálogo tem 1.806 entradas preenchidas, sem pendências. O arquivo `review.jsonl` registra separadamente 481 literais técnicos, incluindo chaves de lógica, valores de save e pontuação estrutural. O marcador interno de save fica intacto; o menu gera seu rótulo a partir da data. Cada registro mantém as referências e os destinos observados. A reconstrução do arquivo não substitui o teste no jogo.
 
 Os nomes de carvão e lanterna também são remapeados no desenho do retrato. O rótulo de slot vazio é substituído somente ao compor o texto do menu. A sentinela `empty` preserva seu papel em leituras de save e comparações. O texto padrão de interações foi separado da chave `default`. O teste Windows recompila os quatro pontos de apresentação e verifica o código redesmontado e as referências externas.
 
