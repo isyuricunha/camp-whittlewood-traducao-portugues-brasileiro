@@ -49,3 +49,7 @@ O catálogo tem 1.806 entradas preenchidas, sem pendências. O arquivo `review.j
 Os nomes de carvão e lanterna também são remapeados no desenho do retrato. O rótulo de slot vazio é substituído somente ao compor o texto do menu. A sentinela `empty` preserva seu papel em leituras de save e comparações. O texto padrão de interações foi separado da chave `default`. O teste Windows recompila os quatro pontos de apresentação e verifica o código redesmontado e as referências externas.
 
 O executável local declara `ProductVersion` e `FileVersion` iguais a `1.0.0.0`. Essa versão do executável não identifica por si só o manifesto ou a atualização comercial correspondente. O SHA-256 continua sendo o identificador da origem efetivamente testada.
+
+## Teste do menu principal em jogo
+
+Em 6 de dezembro de 2026, a versão de teste instalada no Windows exibiu **Novo jogo**, **Carregar**, **Opções** e **Sair**. A captura confirmou o cedilha e o til em **Opções**, e o teste do jogador confirmou que as opções abrem como esperado. Os quatro rótulos aprovados foram incorporados ao catálogo. O teste cobriu a tela inicial.
