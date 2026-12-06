@@ -1,0 +1,69 @@
+{
+  "files": {
+    "translation-work/bytecode.py": {
+      "mode": "lf",
+      "sha256": "7a277673b209376e7b21501794710d1b0954072a13e0327d401e143e3e1e12e5"
+    },
+    "translation-work/catalog.py": {
+      "mode": "lf",
+      "sha256": "fa13bfa0d46eb19b8c27cb342ef8d74dc76ff373caac5b5d516587cacf47e8e8"
+    },
+    "translation-work/export-font.csx": {
+      "mode": "lf",
+      "sha256": "3efc9cb8c0e4908f51780f0dff250be5e1782e9545bdcc625cefc7569645bce2"
+    },
+    "translation-work/font.py": {
+      "mode": "lf",
+      "sha256": "fd4be68f2e0031bca5c79b83cb99434062b39b52688158a0a4ae7a38e9798270"
+    },
+    "translation-work/gamemaker.py": {
+      "mode": "lf",
+      "sha256": "bb617ee2ece0100be0150601a09e3991d5a3a664637dba1a3c364493d943bfe1"
+    },
+    "translation-work/import-font.csx": {
+      "mode": "lf",
+      "sha256": "131a552b918048f30984806b8d7fe899c79d9a8c3ac0a733e16a480fa9d9412f"
+    },
+    "translation-work/inventory.py": {
+      "mode": "lf",
+      "sha256": "a97eb77a63af305e3eed22f558ed96a90329f46307854492f4d821e3f6eb57c3"
+    },
+    "translation-work/native.py": {
+      "mode": "lf",
+      "sha256": "95e3b8ba8b513ba6e3f8b45dbc6896f7504c606b01c54132beac6aa2dcf3b1e5"
+    },
+    "translation-work/preflight.py": {
+      "mode": "lf",
+      "sha256": "7da851241ccf7a5adb670c059a6db852890d8b208d3f6b6a84be4ddb1fdbf077"
+    },
+    "translation-work/rewrite-inventory.csx": {
+      "mode": "lf",
+      "sha256": "7b60e15dbd31abae18875095912eab050f33defb3891a82f53f7319b36f6276f"
+    },
+    "translation-work/rewrite-strings.csx": {
+      "mode": "lf",
+      "sha256": "51d6a455b512f73af23a54401d83610d5a6f4df3c663fb975f8d23d013a7c120"
+    },
+    "translation-work/sources.py": {
+      "mode": "lf",
+      "sha256": "2114c6092290ce962225e1993f9ab758da538575e62fa321bc7e70e208a04444"
+    },
+    "translation-work/tests/fixtures/blank.win": {
+      "mode": "binary",
+      "sha256": "8d2c8c2e0bf27d48e9b90708c128098f394cbed7975dd982c38d9bc11825e0b7"
+    },
+    "translation-work/vendor/russo-one/OFL.txt": {
+      "mode": "binary",
+      "sha256": "3ac1301549523d9861fedca12871f24e575fbd26d520632fc00ba849b471d275"
+    },
+    "translation-work/vendor/russo-one/RussoOne-Regular.ttf": {
+      "mode": "binary",
+      "sha256": "bc0abcc660bd8b7ad3000ecb2898a27c58a29a50f7ec81652fa12e75148d09df"
+    }
+  },
+  "schema": 1,
+  "shapes": {
+    "mode": "lf",
+    "sha256": "7c600cf01316c1dafb53717e455ed64743e0ded2a4d857e90c976aba3ff60ab5"
+  }
+}
