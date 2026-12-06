@@ -3,7 +3,7 @@ import tempfile
 import unittest
 
 from test_bytecode import fixture
-from catalog import profile_catalog, speaker_evidence
+from catalog import category, profile_catalog, speaker_evidence
 from gamemaker import GameData
 
 
@@ -20,6 +20,13 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(rows[0]["EN"], "Example line.")
         self.assertEqual(rows[0]["PTBR"], "")
         self.assertEqual(rows[0]["context"][0]["code"], "fixture_scene")
+
+    def test_save_state_marker_is_not_a_display_label(self):
+        code = "gml_Object_obj_save_Step_0"
+        self.assertEqual(category('            slot1Time = "saved";', code), "interno")
+        self.assertEqual(category('            displayString = "Slot 1: ";', code), "interface")
+        self.assertEqual(category('            option[0] = "saved";', code), "interface")
+        self.assertIsNone(category('            slot1Time = "Other";', code))
 
     def test_non_presentation_literal_stays_in_review(self):
         rows, review = self.profile('if (state == "Example line.") break;')

@@ -63,8 +63,10 @@ def category(line, code):
     field = match[1]
     if field == "UIText" and code == "gml_Object_obj_doorInteraction_Create_0":
         return "interface"
-    if field == "slot1Time" and code == "gml_Object_obj_save_Step_0":
-        return "interface"
+    # This state marker also shares a STRG entry with the VM variable name.
+    # The visible save label is built separately from displayString and timeString.
+    if code == "gml_Object_obj_save_Step_0" and re.fullmatch(r'slot1Time\s*=\s*"saved"\s*;', line.strip()):
+        return "interno"
     if field in {"endLabel", "endnum"} and code == "gml_Object_obj_escapeScene_Draw_73":
         return "interface"
     if field == "option" or (field == "displayString" and code == "gml_Object_obj_save_Step_0"):
