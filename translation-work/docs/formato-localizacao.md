@@ -53,3 +53,14 @@ O executável local declara `ProductVersion` e `FileVersion` iguais a `1.0.0.0`.
 ## Teste do menu principal em jogo
 
 Em 6 de dezembro de 2026, a versão de teste instalada no Windows exibiu **Novo jogo**, **Carregar**, **Opções** e **Sair**. A captura confirmou o cedilha e o til em **Opções**, e o teste do jogador confirmou que as opções abrem como esperado. Os quatro rótulos aprovados foram incorporados ao catálogo. O teste cobriu a tela inicial.
+
+## Inscrições do tutorial
+
+Os dez quadros de giz (teclado e controle) estão em translation-work/assets/tutorial-chalk.
+O build usa UndertaleModCli 0.9.2.0 para substituir as regiões existentes no atlas,
+sem alterar dimensões, referências de sprites ou controles. Os quadros reexportados
+são comparados pixel a pixel com os PNGs; somente o chunk TXTR pode mudar.
+O recibo de build inclui o SHA-256 de cada imagem. A etapa é vinculada ao SHA-256
+da revisão original para impedir a aplicação automática sobre uma atualização
+incompatível. Ao atualizar a origem, revisar os sprites antes de adaptar essa etapa.
+Em 6 de dezembro de 2026, o jogador confirmou que a atualização instalada estava correta.
