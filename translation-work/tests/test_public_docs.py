@@ -33,7 +33,7 @@ class PublicDocumentationTest(unittest.TestCase):
         self.assertIsNone(PUBLIC_FORBIDDEN.search("Coordenação e manutenção — Yuri Cunha."))
 
     def test_license_and_explicit_contribution_process(self):
-        self.assertEqual(hashlib.sha256((ROOT / "LICENSE").read_bytes()).hexdigest(), LICENSE_SHA256)
+        self.assertEqual(hashlib.sha256((ROOT / "LICENSE-CONTENT").read_bytes()).hexdigest(), LICENSE_SHA256)
         permission = (ROOT / "GAME-DEVELOPER-PERMISSION.md").read_text(encoding="utf-8")
         self.assertIn("NickSchemes", permission)
         self.assertIn("Camp Whittlewood (Steam App 4813190)", permission)

@@ -39,7 +39,9 @@ O portal reúne outras traduções e formas de participação. Quem quiser apoia
 
 ## 📜 Licença
 
-O conteúdo original que o projeto tem autoridade para licenciar segue a **CC BY-NC-SA 4.0**. A reutilização exige crédito e indicação de alterações, é limitada a fins não comerciais e exige que adaptações sejam compartilhadas sob a mesma licença ou uma licença compatível autorizada. Os direitos sobre o jogo, seus textos originais, marcas e recursos pertencem aos respectivos titulares. [Licença completa](LICENSE) · [Resumo da Creative Commons](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+**Código e ferramentas:** [GNU AGPL v3.0](LICENSE).
+
+O conteúdo original que o projeto tem autoridade para licenciar segue a **CC BY-NC-SA 4.0**. A reutilização exige crédito e indicação de alterações, é limitada a fins não comerciais e exige que adaptações sejam compartilhadas sob a mesma licença ou uma licença compatível autorizada. Os direitos sobre o jogo, seus textos originais, marcas e recursos pertencem aos respectivos titulares. [Licença completa](LICENSE-CONTENT) · [Resumo da Creative Commons](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 A desenvolvedora e a editora autorizada podem incorporar oficialmente as contribuições licenciadas para esse fim, inclusive em edições comerciais, sem royalties e com créditos. A permissão depende dos direitos efetivamente concedidos por cada titular. [Permissão de integração oficial](GAME-DEVELOPER-PERMISSION.md) · [Como contribuir](CONTRIBUTING.md)
 
